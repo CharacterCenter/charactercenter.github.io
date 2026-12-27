@@ -1,0 +1,380 @@
+:root {
+  --vp-c-brand-1: #4fc1ff;
+  --vp-c-brand-2: #1a8ce8;
+  --vp-c-brand-3: #0078d4;
+  --vp-c-brand-soft: rgba(0, 120, 212, 0.16);
+
+  --vp-c-bg: #16171a;
+  --vp-c-bg-alt: #121315;
+  --vp-c-bg-elv: #1c1e22;
+  --vp-c-bg-soft: #1c1e22;
+
+  --vp-c-text-1: #e8ecf0;
+  --vp-c-text-2: #a8b1bb;
+  --vp-c-text-3: #7c8590;
+
+  --vp-c-divider: rgba(255, 255, 255, 0.09);
+  --vp-c-border: rgba(255, 255, 255, 0.13);
+  --vp-c-gutter: rgba(255, 255, 255, 0.07);
+
+  --vp-home-hero-name-color: #4fc1ff;
+  --vp-home-hero-name-color-2: #7b9dff;
+
+  --vp-button-brand-bg: #0078d4;
+  --vp-button-brand-hover-bg: #1a8ce8;
+  --vp-button-brand-active-bg: #006cbe;
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-hover-border: transparent;
+
+  --vp-button-alt-bg: #24262b;
+  --vp-button-alt-hover-bg: #2d3036;
+  --vp-button-alt-border: #3b3f46;
+  --vp-button-alt-hover-border: #4c515a;
+  --vp-button-alt-text: #dfe4e9;
+  --vp-button-alt-hover-text: #ffffff;
+
+  --vp-code-block-bg: #131417;
+  --vp-code-bg: rgba(255, 255, 255, 0.07);
+
+  --vp-nav-bg-color: rgba(22, 23, 26, 0.82);
+  --vp-nav-height: 60px;
+
+  --vp-sidebar-bg-color: #131417;
+  --vp-custom-block-tip-bg: rgba(0, 120, 212, 0.1);
+  --vp-custom-block-tip-border: rgba(79, 193, 255, 0.36);
+  --vp-custom-block-warning-bg: rgba(201, 154, 46, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(0, 120, 212, 0.4);
+  color: #fff;
+}
+
+/* ============================ 导航栏 ============================ */
+.VPNav .VPNavBar {
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.VPNavBarTitle .title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.VPNavBarTitle .logo {
+  width: 26px;
+  height: 26px;
+}
+.VPNavBarMenuLink {
+  font-weight: 500;
+}
+
+/* ============================ 首页 Hero ============================ */
+.VPHome {
+  background:
+    radial-gradient(820px 520px at 14% 4%, rgba(0, 120, 212, 0.16), transparent 66%),
+    radial-gradient(680px 480px at 90% 28%, rgba(118, 82, 214, 0.12), transparent 68%);
+}
+.VPHero {
+  padding-top: 84px !important;
+  padding-bottom: 24px !important;
+}
+.VPHero .container {
+  align-items: center;
+}
+.VPHero .main {
+  max-width: 600px;
+  order: 1 !important;
+}
+.VPHero .name {
+  font-size: 15px !important;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  background: none !important;
+  -webkit-text-fill-color: var(--vp-c-brand-1) !important;
+  color: var(--vp-c-brand-1);
+}
+.VPHero .text {
+  font-size: clamp(42px, 6vw, 72px) !important;
+  line-height: 1.08 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.02em;
+  background: linear-gradient(96deg, #f2f7fb 0%, #d9ecff 34%, #7b9dff 74%, #a98bff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  padding-bottom: 6px;
+}
+.VPHero .tagline {
+  margin-top: 22px !important;
+  max-width: 540px !important;
+  font-size: 16px !important;
+  line-height: 1.9 !important;
+  color: var(--vp-c-text-2) !important;
+}
+.VPHero .actions {
+  margin-top: 30px !important;
+  gap: 6px !important;
+}
+.VPHero .action .VPButton {
+  height: 46px;
+  padding: 0 24px;
+  border-radius: 5px;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+.VPHero .VPButton.brand {
+  box-shadow: 0 8px 22px rgba(0, 120, 212, 0.32);
+}
+.VPHero .image {
+  min-width: 0;
+  order: 2 !important;
+  margin: 0 !important;
+}
+.VPHero .image-container {
+  width: 100% !important;
+  height: auto !important;
+  transform: none !important;
+}
+.VPHero .image-bg {
+  display: none;
+}
+
+/* ============================ 特性卡片 ============================ */
+.VPFeatures {
+  padding: 22px 24px 0 !important;
+}
+.VPFeatures .VPFeature {
+  border: 1px solid var(--vp-c-divider) !important;
+  border-radius: 12px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.012)) !important;
+  transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+.VPFeatures .VPFeature.link:hover {
+  border-color: rgba(79, 193, 255, 0.42) !important;
+  background: linear-gradient(180deg, rgba(0, 120, 212, 0.08), rgba(255, 255, 255, 0.015)) !important;
+  transform: translateY(-3px);
+}
+.VPFeature .box {
+  padding: 26px 24px 28px;
+}
+.VPFeature .box > .VPImage {
+  width: 44px;
+  height: 44px;
+  padding: 9px;
+  box-sizing: border-box;
+  border-radius: 9px;
+  background: rgba(0, 120, 212, 0.12);
+  border: 1px solid rgba(79, 193, 255, 0.22);
+  margin-bottom: 18px !important;
+}
+.VPFeature .icon {
+  width: 44px !important;
+  height: 44px !important;
+  margin-bottom: 18px !important;
+  border-radius: 9px !important;
+  background: rgba(0, 120, 212, 0.12) !important;
+  border: 1px solid rgba(79, 193, 255, 0.22);
+  font-size: 20px;
+}
+.VPFeature .title {
+  font-size: 16.5px !important;
+  font-weight: 600 !important;
+  color: var(--vp-c-text-1);
+  margin-bottom: 9px;
+}
+.VPFeature .details {
+  font-size: 13.8px !important;
+  line-height: 1.78 !important;
+  color: var(--vp-c-text-2) !important;
+}
+
+/* ============================ 文档页 ============================ */
+.VPDoc {
+  padding-top: 36px !important;
+}
+.vp-doc h1 {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  margin-bottom: 18px;
+}
+.vp-doc h2 {
+  margin-top: 44px;
+  padding-top: 22px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 24px;
+  font-weight: 700;
+}
+.vp-doc h3 {
+  font-size: 18px;
+  margin-top: 26px;
+}
+.vp-doc p,
+.vp-doc li {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--vp-c-text-2);
+}
+.vp-doc strong {
+  color: var(--vp-c-text-1);
+}
+.vp-doc a {
+  text-decoration-color: rgba(79, 193, 255, 0.4);
+  text-underline-offset: 3px;
+}
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+.vp-doc .custom-block {
+  border-radius: 8px;
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+.vp-doc table {
+  display: table;
+  width: 100%;
+  font-size: 14px;
+}
+.vp-doc th {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+.vp-doc tr:nth-child(2n) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* ============================ 侧边栏与目录 ============================ */
+.VPSidebarItem .text {
+  font-size: 14px;
+}
+.VPSidebarItem.is-active > .item .link .text,
+.VPSidebarItem.is-active > .item .text {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}
+.VPDocOutlineItem a.outline-link.active {
+  color: var(--vp-c-brand-1);
+}
+
+/* ============================ 下载页 ============================ */
+.dl-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 24px 0 8px;
+  padding: 26px 28px;
+  border-radius: 12px;
+  border: 1px solid rgba(79, 193, 255, 0.24);
+  background:
+    radial-gradient(420px 220px at 0% 0%, rgba(0, 120, 212, 0.24), transparent 70%),
+    radial-gradient(360px 220px at 100% 100%, rgba(118, 82, 214, 0.2), transparent 70%),
+    var(--vp-c-bg-soft);
+}
+.dl-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 8px;
+}
+.dl-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  margin-bottom: 6px;
+}
+.dl-desc {
+  font-size: 13.5px;
+  color: var(--vp-c-text-2);
+}
+.dl-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: none;
+}
+.dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 5px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none !important;
+  color: var(--vp-c-text-1);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--vp-c-divider);
+  white-space: nowrap;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.vp-doc a.dl-btn {
+  color: var(--vp-c-text-1);
+}
+.vp-doc a.dl-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+.dl-btn.primary {
+  background: #0078d4;
+  border-color: #0078d4;
+  color: #fff;
+}
+.vp-doc a.dl-btn.primary {
+  color: #fff;
+}
+.vp-doc a.dl-btn.primary:hover {
+  background: #1a8ce8;
+  border-color: #1a8ce8;
+}
+@media (max-width: 720px) {
+  .dl-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+  .dl-actions {
+    width: 100%;
+  }
+}
+
+/* ============================ 页脚 ============================ */
+.VPFooter {
+  border-top: 1px solid var(--vp-c-divider) !important;
+  background: var(--vp-c-bg-alt) !important;
+}
+.VPFooter .message,
+.VPFooter .copyright {
+  font-size: 13px;
+  color: var(--vp-c-text-3);
+}
+
+@media (max-width: 960px) {
+  .VPHero {
+    padding-top: 56px !important;
+    padding-bottom: 20px !important;
+  }
+  .VPHero .main {
+    max-width: none;
+  }
+  .VPHero .image {
+    margin: 26px 0 0 !important;
+  }
+  .VPHero .image-container {
+    margin-top: 0;
+  }
+}
