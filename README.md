@@ -28,13 +28,32 @@ docs/
     config.mts          站点配置（导航、侧边栏、搜索、页脚）
     theme/
       index.ts          自定义主题入口
-      Layout.vue        布局（注入首页 Hero 预览与扩展区块）
-      custom.css        全局样式与主题变量
+      Layout.vue        布局（首页渲染官网模板，其余页面使用默认文档布局）
+      custom.css        文档页全局样式与主题变量
       components/
-        HeroMock.vue    首页软件界面预览
-        HomeExtra.vue   首页创作流程与底部 CTA
+        cursor/         首页：cursor.com 复刻模板（layout: cursor-home）
+          content.ts    模板全部文案与链接（替换内容只改这里）
+          cursor.css    设计变量、导航、按钮与版式
+          CursorHome.vue  页面组装与滚动进入动画
+          CursorNav.vue   顶部导航（悬停下拉 + 移动端面板）
+          CursorAnnounce.vue  首屏全屏品牌公告
+          CursorHero.vue      主 Hero
+          CursorLogos.vue     客户 Logo 墙
+          CursorFeatures.vue  四段交替特性（含终端安装命令卡片）
+          CursorVoices.vue    用户评价（3×2 卡片）
+          CursorFrontier.vue  Stay on the frontier 三列卡片
+          CursorTeam.vue      团队介绍条
+          CursorCta.vue       底部行动号召
+          CursorFooter.vue    页脚（5 列链接）
+          CursorMark.vue      Logo 标识
+          FitBox.vue          等比缩放画盒（示意画按设计稿尺寸绘制）
+          mocks/              各区块的界面示意（纯 HTML/CSS 占位）
+            HeroMock.vue / MockMission.vue / MockCloud.vue / MockTools.vue
+            MockBot.vue / MockModels.vue / MockMobile.vue / MockCode.vue
+        HeroMock.vue    旧版首页界面预览（仅默认 layout: home 时使用）
+        HomeExtra.vue   旧版首页扩展区块（仅默认 layout: home 时使用）
   public/               静态资源（logo、图标等）
-  index.md              首页
+  index.md              首页（frontmatter: layout: cursor-home）
   guide/                使用指南（快速开始、功能特性、界面与操作、常见问题）
   download.md           下载页
   about.md              关于页

@@ -25,5 +25,5 @@ CharacterCenter（角色中心）是一款面向创作者与游戏美术的桌�
 
 ## 关于作者
 
-- GitHub：[https://github.com/weivis](https://github.com/weivis)
+- GitHub：[https://weivis.github.io/](https://weivis.github.io/)
 - Bilibili：[https://space.bilibili.com/4028423](https://space.bilibili.com/4028423)

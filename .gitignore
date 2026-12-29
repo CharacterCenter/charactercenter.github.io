@@ -5,3 +5,7 @@ docs/.vitepress/dist/
 *.log
 .DS_Store
 Thumbs.db
+
+# 原始截图素材与项目工作记录不纳入版本库
+screenshots/
+.workbuddy/

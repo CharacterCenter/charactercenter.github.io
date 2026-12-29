@@ -6,14 +6,17 @@ export default defineConfig({
   description: '基于 AI 的虚拟角色外观创作工具，支持参考图与参数搭配，生成角色设定图与三视图。',
   appearance: 'force-dark',
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#0078d4' }],
+    ['link', { rel: 'icon', href: '/favicon.ico', sizes: 'any' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon-192.png' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '192x192', href: '/favicon-192.png' }],
+    ['meta', { name: 'theme-color', content: '#f7f7f4' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:title', content: 'CharacterCenter · 角色中心' }],
     ['meta', { name: 'og:description', content: '基于 AI 的虚拟角色外观创作工具，一键生成角色设定图与三视图。' }]
   ],
   themeConfig: {
-    logo: '/logo.svg',
+    logo: '/icon.png',
     siteTitle: 'CharacterCenter',
     nav: [
       { text: '首页', link: '/' },
